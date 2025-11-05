@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>To-Do com LocalStorage</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Lista de Tarefas</h1>
+      <p>Adicione, conclua, edite e remova tarefas. Dados salvos no navegador.</p>
+    </header>
+
+    <main class="app" id="app">
+      <div class="row">
+        <input id="campo" type="text" placeholder="Digite uma nova tarefa e pressione Enter">
+        <button id="adicionar" type="button" aria-label="Adicionar tarefa">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Adicionar
+        </button>
+      </div>
+
+      <div class="controls">
+        <div class="filtros">
+          <button data-filtro="todas" aria-pressed="true">Todas</button>
+          <button data-filtro="abertas" aria-pressed="false">Abertas</button>
+          <button data-filtro="concluidas" aria-pressed="false">Concluídas</button>
+        </div>
+        <div class="acoes">
+          <button id="limparConcluidas" title="Remove todas as tarefas concluídas">
+            Limpar concluídas
+          </button>
+        </div>
+      </div>
+
+      <div class="progresso">
+        <div class="barra">
+          <div id="barraPreenchimento" class="preenchimento"></div>
+        </div>
+        <div class="contagem" id="contagem"></div>
+      </div>
+
+      <ul id="lista" aria-live="polite"></ul>
+      <div class="vazio" id="vazio" hidden>Nenhuma tarefa por aqui…</div>
+    </main>
+
+    <footer class="rodape">
+      <span>To-Do · LocalStorage</span>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
