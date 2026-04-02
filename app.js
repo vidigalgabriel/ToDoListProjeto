@@ -150,6 +150,13 @@ function render() {
 function adicionarTarefa() {
   const texto = campo.value.trim()
   if (!texto) { campo.focus(); return }
+
+  if (tarefas.some(t => t.texto.toLowerCase() === texto.toLowerCase())) {
+    alert('Essa tarefa já existe.')
+    campo.focus()
+    return
+  }
+
   const nova = { id: gerarId(), texto, done: false, createdAt: Date.now() }
   tarefas.push(nova)
   salvarNoStorage()
