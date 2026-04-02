@@ -1,23 +1,44 @@
-# ToDo List Projeto
+# ToDo List
 
-Um aplicativo simples de lista de tarefas (ToDo List) desenvolvido em HTML, CSS e JavaScript puro.
+Aplicação web de lista de tarefas desenvolvida com JavaScript puro, com foco em manipulação de DOM e persistência de dados no navegador.
 
 ## Funcionalidades
 
-- Adicionar novas tarefas
-- Editar tarefas existentes (duplo clique)
-- Marcar tarefas como concluídas
-- Filtrar tarefas: Todas, Abertas, Concluídas
-- Contador de tarefas abertas/concluídas
-- Barra de progresso das tarefas concluídas
-- Remover tarefas individuais ou todas concluídas
+- CRUD completo de tarefas
+- Edição inline (duplo clique)
+- Marcar/desmarcar tarefas como concluídas
+- Marcar/desmarcar todas as tarefas
+- Filtros por status (todas, abertas, concluídas)
+- Persistência do filtro selecionado
+- Prevenção de tarefas duplicadas
+- Contador dinâmico de tarefas
+- Barra de progresso
+- Remoção individual e em lote
+- Persistência com LocalStorage
 
 ## Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript (ES6)
-- LocalStorage (para persistência de dados no navegador)
+- HTML
+- CSS
+- JavaScript (Vanilla)
+- LocalStorage
 
-## Estrutura do Projeto
+## Estrutura
 
+
+.
+├── index.html
+├── style.css
+├── app.js
+└── README.md
+
+
+## Execução
+
+
+git clone https://github.com/vidigalgabriel/ToDoListProjeto.git
+
+cd ToDoListProjeto
+
+
+Abra o arquivo `index.html` no navegador.
