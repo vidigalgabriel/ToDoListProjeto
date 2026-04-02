@@ -5,6 +5,7 @@ const vazio = document.querySelector('#vazio')
 const contagem = document.querySelector('#contagem')
 const filtros = document.querySelectorAll('.filtros button[data-filtro]')
 const btnLimparConcluidas = document.querySelector('#limparConcluidas')
+const btnMarcarTodas = document.querySelector('#marcarTodas')
 const barraPreenchimento = document.querySelector('#barraPreenchimento')
 
 const CHAVE = 'tarefas-v2'
@@ -173,6 +174,19 @@ filtros.forEach(btn => btn.addEventListener('click', () => {
   salvarFiltro()
   render()
 }))
+
+btnMarcarTodas.addEventListener('click', () => {
+  if (!tarefas.length) return
+  const todasConcluidas = tarefas.every(t => t.done)
+
+  tarefas = tarefas.map(t => ({
+    ...t,
+    done: !todasConcluidas
+  }))
+
+  salvarNoStorage()
+  render()
+})
 
 btnLimparConcluidas.addEventListener('click', () => {
   if (!tarefas.some(t => t.done)) return
